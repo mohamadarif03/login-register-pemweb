@@ -137,7 +137,6 @@ body {
   text-decoration: underline;
 }
 
-/* Floating shapes for background animation feel */
 .circle {
   position: absolute;
   background: rgba(255, 255, 255, 0.1);
